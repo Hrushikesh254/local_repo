@@ -1,7 +1,7 @@
 # GITHUB_DEMO
 HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
-
 # --------------------------------------------------------
+
 1) create a git repository
 2) open visual studio code
 3) open terminal
@@ -88,3 +88,8 @@ HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
     means we are working on same branch in future also so after using this command at once then next time we can use 
     # git push
     only then our code will push on that branch.
+
+17) after fix something in project then use this commands
+    # git add .
+    # git commit -m "Fixed Readme"
+    # git push
