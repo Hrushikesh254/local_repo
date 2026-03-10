@@ -181,3 +181,16 @@ HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
 
 19) If we switch in another branch then whatever the changes we make in last branch that will not be show in new branch.
     - means that code or whatever is it will be removed in new branch
+
+# Merging code 
+# Way 1 using command line
+git diff <- branch name ->  (to compare commits, branches, files & more)
+
+git merge <- branch name ->  (to merge 2 branches)
+
+# way 2
+Create a PR (Pull Request)
+
+# Pull request 
+It lets you tell others about changes you have pushed to a branch in a repository on GitHub
+
