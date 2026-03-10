@@ -177,6 +177,7 @@ HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
     PS E:\github_demo\LocalRepo> git branch
     feature1
     * main
+<<<<<<< HEAD
     PS E:\github_demo\LocalRepo> 
 
 19) If we switch in another branch then whatever the changes we make in last branch that will not be show in new branch.
@@ -193,4 +194,10 @@ Create a PR (Pull Request)
 
 # Pull request 
 It lets you tell others about changes you have pushed to a branch in a repository on GitHub
+=======
+    
+    PS E:\github_demo\LocalRepo> 
+    
+19) If we switch in another branch then whatever the changes we make...
+>>>>>>> feature1
 
