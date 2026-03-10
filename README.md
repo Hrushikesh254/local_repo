@@ -179,4 +179,6 @@ HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
     * main
     
     PS E:\github_demo\LocalRepo> 
+    
+19) If we switch in another branch then whatever the changes we make...
 
