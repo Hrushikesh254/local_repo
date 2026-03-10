@@ -93,3 +93,91 @@ HERE WE ARE LEARNING ABOUT HOW TO USE GIT &amp; GITHUB
     # git add .
     # git commit -m "Fixed Readme"
     # git push
+
+18) WorkFlow 
+    # local git 
+        1) first create a repo in github
+        2) clone that repo 
+            2.1) make changes 
+            2.2) add
+            2.3) commit
+            2.4) push 
+    
+    # Git Branches
+    git branch          (to check branch)
+
+    git branch -M main  (to rename branch)
+
+    git checkout <- branch name ->  (to navigate another branch)
+
+    git checkout -b <- new branch name ->  (to create new branch)
+    # PS E:\github_demo\LocalRepo> git checkout -b feature1
+    # Switched to a new branch 'feature1'
+
+    git branch -d <- branch name ->  (to delete branch)
+
+    # This is how we can change our branch
+
+    PS E:\github_demo\LocalRepo> git checkout -b feature1
+    Switched to a new branch 'feature1'
+    
+    PS E:\github_demo\LocalRepo> git branch
+    * feature1
+     main
+
+    PS E:\github_demo\LocalRepo> git checkout main
+    Switched to branch 'main'
+    Your branch is up to date with 'origin/main'.
+
+    PS E:\github_demo\LocalRepo> git branch
+    feature1
+    * main
+    
+    PS E:\github_demo\LocalRepo> git checkout feature1
+    Switched to branch 'feature1'
+    
+    PS E:\github_demo\LocalRepo> git branch
+    * feature1
+      main
+
+    PS E:\github_demo\LocalRepo> 
+
+    # let we create a new branch
+    PS E:\github_demo\LocalRepo> git checkout -b feature2
+    Switched to a new branch 'feature2'
+
+    PS E:\github_demo\LocalRepo> git branch 
+    feature1
+    * feature2
+    main
+    PS E:\github_demo\LocalRepo> 
+
+    # Now we have a 3 branches but if i want to delete feature2 branch that time I can't delete that branch because to delete that branch I want to switch  to another branch then I can delete that branch 
+
+    PS E:\github_demo\LocalRepo> git branch -d feature2
+    error: cannot delete branch 'feature2' used by worktree at 'E:/github_demo/LocalRepo'
+    PS E:\github_demo\LocalRepo> 
+
+    # solution
+    PS E:\github_demo\LocalRepo> git checkout main
+    Switched to branch 'main'
+    Your branch is up to date with 'origin/main'.
+    
+    PS E:\github_demo\LocalRepo> git branch
+    feature1
+    feature2
+    * main
+    
+    PS E:\github_demo\LocalRepo> 
+
+    # Now we have only 2 branch
+    PS E:\github_demo\LocalRepo> git branch -d feature2
+    Deleted branch feature2 (was 39fd970).
+    
+    PS E:\github_demo\LocalRepo> git branch
+    feature1
+    * main
+    PS E:\github_demo\LocalRepo> 
+
+19) If we switch in another branch then whatever the changes we make in last branch that will not be show in new branch.
+    - means that code or whatever is it will be removed in new branch
